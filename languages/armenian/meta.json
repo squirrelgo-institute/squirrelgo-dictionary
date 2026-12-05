@@ -1,0 +1,22 @@
+{
+  "id": "armenian",
+  "name": "Armenian",
+  "nativeName": "Հայերեն",
+  "writingSystems": [
+    "armenian"
+  ],
+  "characterKeys": [
+    "armenian"
+  ],
+  "notes": "Eastern Armenian in the Armenian alphabet.",
+  "speech": "hy-AM",
+  "code": "hye",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "after"
+  }
+}

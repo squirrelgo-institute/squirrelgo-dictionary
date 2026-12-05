@@ -1,0 +1,22 @@
+{
+  "id": "greek",
+  "name": "Greek",
+  "nativeName": "Ελληνικά",
+  "writingSystems": [
+    "greek"
+  ],
+  "characterKeys": [
+    "greek"
+  ],
+  "notes": "Modern Greek in the Greek alphabet, 24 letters with a stress mark.",
+  "speech": "el-GR",
+  "code": "ell",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "before"
+  }
+}

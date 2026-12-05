@@ -1,0 +1,22 @@
+{
+  "id": "bengali",
+  "name": "Bengali",
+  "nativeName": "বাংলা",
+  "writingSystems": [
+    "bengali"
+  ],
+  "characterKeys": [
+    "bengali"
+  ],
+  "notes": "Bengali (Bangla) in the Bengali–Assamese script.",
+  "speech": "bn-BD",
+  "code": "ben",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "after"
+  }
+}

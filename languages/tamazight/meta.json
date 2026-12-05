@@ -1,0 +1,19 @@
+{
+  "id": "tamazight",
+  "name": "Tamazight",
+  "nativeName": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+  "writingSystems": [
+    "tifinagh"
+  ],
+  "characterKeys": [
+    "tifinagh"
+  ],
+  "notes": "Standard Moroccan Tamazight in Tifinagh, the geometric alphabet of the Amazigh (Berber) languages.",
+  "speech": "zgh",
+  "code": "zgh",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

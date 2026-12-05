@@ -1,0 +1,19 @@
+{
+  "id": "inuktitut",
+  "name": "Inuktitut",
+  "nativeName": "ᐃᓄᒃᑎᑐᑦ",
+  "writingSystems": [
+    "syllabics"
+  ],
+  "characterKeys": [
+    "syllabics"
+  ],
+  "notes": "Inuktitut in Canadian syllabics, where turning a shape changes its vowel.",
+  "speech": "iu",
+  "code": "iku",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "amharic",
+  "name": "Amharic",
+  "nativeName": "አማርኛ",
+  "writingSystems": [
+    "ethiopic"
+  ],
+  "characterKeys": [
+    "ethiopic"
+  ],
+  "notes": "Amharic in the Ethiopic fidel, where each letter has seven vowel orders.",
+  "speech": "am-ET",
+  "code": "amh",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

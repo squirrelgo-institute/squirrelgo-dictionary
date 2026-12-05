@@ -1,0 +1,31 @@
+{
+  "id": "japanese",
+  "name": "Japanese",
+  "nativeName": "日本語",
+  "writingSystems": [
+    "hiragana",
+    "katakana",
+    "kanji"
+  ],
+  "characterKeys": [
+    "hiragana",
+    "katakana",
+    "kanji"
+  ],
+  "notes": "Hiragana, Katakana, and Kanji. Kanji can also be viewed in Hanzi or Hanja context.",
+  "speech": "ja-JP",
+  "code": "jpn",
+  "data": {
+    "characters": [
+      "characters.js",
+      "../cjk/characters.js",
+      "kanji.js"
+    ],
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "after"
+  }
+}

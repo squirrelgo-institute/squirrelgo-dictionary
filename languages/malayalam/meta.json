@@ -1,0 +1,19 @@
+{
+  "id": "malayalam",
+  "name": "Malayalam",
+  "nativeName": "മലയാളം",
+  "writingSystems": [
+    "malayalam"
+  ],
+  "characterKeys": [
+    "malayalam"
+  ],
+  "notes": "Malayalam in the Malayalam script, spoken in Kerala.",
+  "speech": "ml-IN",
+  "code": "mal",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

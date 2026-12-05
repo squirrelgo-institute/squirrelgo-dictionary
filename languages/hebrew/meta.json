@@ -1,0 +1,23 @@
+{
+  "id": "hebrew",
+  "name": "Hebrew",
+  "nativeName": "עברית",
+  "writingSystems": [
+    "hebrew"
+  ],
+  "characterKeys": [
+    "hebrew"
+  ],
+  "notes": "Modern Hebrew, written right to left; vowel points are usually left out.",
+  "speech": "he-IL",
+  "direction": "rtl",
+  "code": "heb",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "before"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gujarati",
+  "name": "Gujarati",
+  "nativeName": "ગુજરાતી",
+  "writingSystems": [
+    "gujarati"
+  ],
+  "characterKeys": [
+    "gujarati"
+  ],
+  "notes": "Gujarati in its own script, a cousin of Devanagari without the headline.",
+  "speech": "gu-IN",
+  "code": "guj",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

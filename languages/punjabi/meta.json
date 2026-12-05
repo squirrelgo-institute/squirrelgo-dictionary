@@ -1,0 +1,19 @@
+{
+  "id": "punjabi",
+  "name": "Punjabi",
+  "nativeName": "ਪੰਜਾਬੀ",
+  "writingSystems": [
+    "gurmukhi"
+  ],
+  "characterKeys": [
+    "gurmukhi"
+  ],
+  "notes": "Punjabi in Gurmukhi, the script used in India.",
+  "speech": "pa-IN",
+  "code": "pan",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

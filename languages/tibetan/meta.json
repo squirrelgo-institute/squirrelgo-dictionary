@@ -1,0 +1,19 @@
+{
+  "id": "tibetan",
+  "name": "Tibetan",
+  "nativeName": "བོད་སྐད",
+  "writingSystems": [
+    "tibetan"
+  ],
+  "characterKeys": [
+    "tibetan"
+  ],
+  "notes": "Tibetan in the Uchen script, syllables separated by a dot called tsheg.",
+  "speech": "bo",
+  "code": "bod",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

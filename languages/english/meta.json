@@ -1,0 +1,20 @@
+{
+  "id": "english",
+  "name": "English",
+  "nativeName": "English",
+  "writingSystems": [
+    "latin"
+  ],
+  "characterKeys": [],
+  "notes": "English in the Latin alphabet, for learners of English as a second language.",
+  "speech": "en-US",
+  "code": "eng",
+  "data": {
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "before",
+    "@possessive": "after"
+  },
+  "order": "SVO"
+}

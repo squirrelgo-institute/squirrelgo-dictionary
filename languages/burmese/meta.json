@@ -1,0 +1,19 @@
+{
+  "id": "burmese",
+  "name": "Burmese",
+  "nativeName": "မြန်မာ",
+  "writingSystems": [
+    "burmese"
+  ],
+  "characterKeys": [
+    "burmese"
+  ],
+  "notes": "Burmese in the round Myanmar script, with vowels, tones and medial letters written around each consonant.",
+  "speech": "my-MM",
+  "code": "mya",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

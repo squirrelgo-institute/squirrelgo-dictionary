@@ -1,0 +1,19 @@
+{
+  "id": "cherokee",
+  "name": "Cherokee",
+  "nativeName": "ᏣᎳᎩ",
+  "writingSystems": [
+    "cherokee"
+  ],
+  "characterKeys": [
+    "cherokee"
+  ],
+  "notes": "Cherokee in Sequoyah's syllabary of 85 characters.",
+  "speech": "chr",
+  "code": "chr",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

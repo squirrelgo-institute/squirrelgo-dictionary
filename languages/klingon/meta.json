@@ -1,0 +1,24 @@
+{
+  "id": "klingon",
+  "name": "Klingon",
+  "nativeName": "tlhIngan Hol",
+  "writingSystems": [
+    "pIqaD"
+  ],
+  "characterKeys": [
+    "klingon"
+  ],
+  "notes": "pIqaD script.",
+  "font": "pIqaD",
+  "code": "tlh",
+  "data": {
+    "characters": "characters.js",
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "after"
+  },
+  "order": "OVS"
+}

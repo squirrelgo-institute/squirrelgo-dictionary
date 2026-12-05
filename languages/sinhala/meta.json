@@ -1,0 +1,19 @@
+{
+  "id": "sinhala",
+  "name": "Sinhala",
+  "nativeName": "සිංහල",
+  "writingSystems": [
+    "sinhala"
+  ],
+  "characterKeys": [
+    "sinhala"
+  ],
+  "notes": "Sinhala in the Sinhala script, spoken in Sri Lanka.",
+  "speech": "si-LK",
+  "code": "sin",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

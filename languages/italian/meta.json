@@ -1,0 +1,19 @@
+{
+  "id": "italian",
+  "name": "Italian",
+  "nativeName": "italiano",
+  "writingSystems": [
+    "latin"
+  ],
+  "characterKeys": [
+    "latin"
+  ],
+  "notes": "Standard Italian in the Latin alphabet, with accents on stressed final vowels.",
+  "speech": "it-IT",
+  "code": "ita",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mongolian",
+  "name": "Mongolian",
+  "nativeName": "ᠮᠣᠩᠭᠣᠯ",
+  "writingSystems": [
+    "mongolian"
+  ],
+  "characterKeys": [
+    "mongolian"
+  ],
+  "notes": "Mongolian in the traditional vertical script used in Inner Mongolia.",
+  "speech": "mn",
+  "code": "mon",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

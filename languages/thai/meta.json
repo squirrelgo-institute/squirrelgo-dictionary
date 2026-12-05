@@ -1,0 +1,22 @@
+{
+  "id": "thai",
+  "name": "Thai",
+  "nativeName": "ไทย",
+  "writingSystems": [
+    "thai"
+  ],
+  "characterKeys": [
+    "thai"
+  ],
+  "notes": "Thai, with 44 consonants in three classes and five tones; words are written without spaces.",
+  "speech": "th-TH",
+  "code": "tha",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "before"
+  }
+}

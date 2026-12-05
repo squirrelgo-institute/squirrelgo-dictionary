@@ -1,0 +1,23 @@
+{
+  "id": "hindi",
+  "name": "Hindi",
+  "nativeName": "हिन्दी",
+  "writingSystems": [
+    "devanagari"
+  ],
+  "characterKeys": [
+    "devanagari"
+  ],
+  "notes": "Devanagari abugida. The id matches the Character Learner's ?lang=hindi.",
+  "speech": "hi-IN",
+  "code": "hin",
+  "data": {
+    "characters": "characters.js",
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "after"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "odia",
+  "name": "Odia",
+  "nativeName": "ଓଡ଼ିଆ",
+  "writingSystems": [
+    "odia"
+  ],
+  "characterKeys": [
+    "odia"
+  ],
+  "notes": "Odia, the language of Odisha, in its round-topped script; consonants carry a built-in o.",
+  "speech": "or-IN",
+  "code": "ory",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

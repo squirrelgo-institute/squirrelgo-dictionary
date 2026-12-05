@@ -1,0 +1,19 @@
+{
+  "id": "manipuri",
+  "name": "Manipuri",
+  "nativeName": "ꯃꯤꯇꯩꯂꯣꯟ",
+  "writingSystems": [
+    "meetei"
+  ],
+  "characterKeys": [
+    "meetei"
+  ],
+  "notes": "Manipuri (Meeteilon) in Meetei Mayek, whose first letters are named after parts of the body.",
+  "speech": "mni",
+  "code": "mni",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

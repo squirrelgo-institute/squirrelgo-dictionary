@@ -1,0 +1,19 @@
+{
+  "id": "kannada",
+  "name": "Kannada",
+  "nativeName": "ಕನ್ನಡ",
+  "writingSystems": [
+    "kannada"
+  ],
+  "characterKeys": [
+    "kannada"
+  ],
+  "notes": "Kannada in the Kannada script, spoken in Karnataka.",
+  "speech": "kn-IN",
+  "code": "kan",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}

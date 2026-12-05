@@ -1,0 +1,27 @@
+{
+  "id": "chinese",
+  "name": "Chinese",
+  "nativeName": "中文",
+  "writingSystems": [
+    "hanzi"
+  ],
+  "characterKeys": [
+    "hanzi"
+  ],
+  "notes": "Chinese characters (hanzi), with pinyin, HSK level and traditional forms.",
+  "speech": "zh-CN",
+  "code": "zho",
+  "data": {
+    "characters": [
+      "../cjk/characters.js",
+      "hanzi.js"
+    ],
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  },
+  "markers": {
+    "default": "before",
+    "@possessive": "after"
+  }
+}

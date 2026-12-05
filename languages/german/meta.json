@@ -1,0 +1,19 @@
+{
+  "id": "german",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "writingSystems": [
+    "latin"
+  ],
+  "characterKeys": [
+    "latin"
+  ],
+  "notes": "Standard German in the Latin alphabet, with umlauts and ß.",
+  "speech": "de-DE",
+  "code": "deu",
+  "data": {
+    "grammar": "grammar.js",
+    "vocab": "vocab.js",
+    "reference": "reference.json"
+  }
+}
