@@ -6,7 +6,7 @@ JED was closed-source freeware that downloaded its dictionary from `www.umibouzu
 
 ## Install
 
-Download [`SquirrelGoJapaneseDictionary.apk`](https://github.com/squirelworks/LanguageStudentDesk/releases/latest/download/SquirrelGoJapaneseDictionary.apk) from the latest SquirrelGo release ([release page](https://github.com/squirelworks/LanguageStudentDesk/releases/latest)). Pull requests and pushes to `main` only check that it still builds; a test APK can be built by hand with the `SquirrelGo test APK` workflow.
+Download [`SquirrelGoJapaneseDictionary.apk`](https://github.com/squirrelgo-institute/squirrelgo-dictionary/releases/latest/download/SquirrelGoJapaneseDictionary.apk) from the latest SquirrelGo release ([release page](https://github.com/squirrelgo-institute/squirrelgo-dictionary/releases/latest)). Pull requests and pushes to `main` only check that it still builds; a test APK can be built by hand with the `SquirrelGo test APK` workflow.
 
 - Package id: `com.squirelworks.squirrelgodictionary`
 - Min Android: 7.0 (API 24)
