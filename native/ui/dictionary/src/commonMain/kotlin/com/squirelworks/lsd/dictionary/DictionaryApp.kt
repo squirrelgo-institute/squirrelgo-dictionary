@@ -20,6 +20,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.darkColorScheme
@@ -66,6 +67,9 @@ fun DictionaryApp(
     var selected by remember { mutableStateOf(defaultLanguageId(catalog, deviceTag, fallbackId)) }
     val scheme = if (dark) darkColorScheme() else lightColorScheme()
     MaterialTheme(colorScheme = scheme) {
+      // Paint the theme background and text colour. Without this the window's own
+      // background (the dark Theme.Material grey on Android) showed through in light mode.
+      Surface(Modifier.fillMaxSize(), color = scheme.background, contentColor = scheme.onBackground) {
         val root = Modifier
             .fillMaxSize()
             .windowInsetsPadding(WindowInsets.safeDrawing)
@@ -109,7 +113,8 @@ fun DictionaryApp(
             }
         }
     }
-}
+      }
+    }
 
 @Composable
 private fun Results(
